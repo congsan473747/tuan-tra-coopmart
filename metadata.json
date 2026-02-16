@@ -1,0 +1,8 @@
+{
+  "name": "Smart Patrol Guard",
+  "description": "A professional security patrol application that captures timestamped photos at checkpoints and logs data for Google Sheets integration.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
